@@ -13,7 +13,7 @@
 // ============================================================================
 // 1. 默认云端订阅链接配置区 (支持 .json / .txt / 任何分行纯数字页面)
 // ============================================================================
-const DEFAULT_REMOTE_URL = "https://raw.githubusercontent.com/placeholder/blacklist.json"; // 👈 请在此处替换为你常用的默认订阅链接
+const DEFAULT_REMOTE_URL = "https://raw.githubusercontent.com/wangmw3617/bili-batch-blacker/refs/heads/main/blacklist.json"; // 👈 请在此处替换为你常用的默认订阅链接
 // ============================================================================
 
 
